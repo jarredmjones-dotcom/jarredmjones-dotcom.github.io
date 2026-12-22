@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://keygateconsulting.com/sitemap.xml
